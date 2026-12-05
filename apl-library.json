@@ -1,0 +1,20 @@
+{
+  "name": "slackify_markdown",
+  "package": "slackify_markdown",
+  "version": "1.0.0",
+  "title": "مكتبة slackify_markdown — مكتبة slackify_markdown للغة APL للغة APL",
+  "description": "مكتبة slackify_markdown للغة APL. كلمات عربية للغة APL تلف حزمة slackify_markdown.",
+  "entry": "slackify_markdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slackify_markdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slackify_markdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slackify_markdown"
+}
